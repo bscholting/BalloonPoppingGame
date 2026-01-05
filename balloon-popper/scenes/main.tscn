@@ -1,0 +1,37 @@
+[gd_scene load_steps=3 format=3 uid="uid://bp7bd6slq8wun"]
+
+[ext_resource type="Script" uid="uid://c15nnkgrkdaa7" path="res://scripts/main.gd" id="1_0wfyh"]
+[ext_resource type="PackedScene" uid="uid://clu0dy61eegvx" path="res://scenes/balloon.tscn" id="2_sugp2"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_0wfyh")
+balloon_scene = ExtResource("2_sugp2")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="ScoreLabel" type="Label" parent="CanvasLayer"]
+offset_left = 417.0
+offset_top = 22.0
+offset_right = 478.0
+offset_bottom = 45.0
+text = "Score: 0"
+
+[node name="MissLabel" type="Label" parent="CanvasLayer"]
+offset_left = 576.0
+offset_top = 23.0
+offset_right = 661.0
+offset_bottom = 46.0
+text = "Misses: 0/5"
+
+[node name="StateLabel" type="Label" parent="CanvasLayer"]
+offset_left = 182.0
+offset_top = 21.0
+offset_right = 294.0
+offset_bottom = 44.0
+text = "Click Balloons!"
+
+[node name="SpawnTimer" type="Timer" parent="."]
+autostart = true
+
+[node name="SpawnBottom" type="Marker2D" parent="."]
+position = Vector2(464, 511)
