@@ -1,0 +1,27 @@
+[gd_scene load_steps=4 format=3 uid="uid://clu0dy61eegvx"]
+
+[ext_resource type="Script" uid="uid://cgleqjr5iitvt" path="res://balloon.gd" id="1_r345k"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_n2rxu"]
+radius = 320.0
+height = 640.0
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_r345k"]
+load_path = "res://.godot/imported/balloon.png-2b5b804480557f5723da7e8d852125f9.ctex"
+
+[node name="Balloon" type="Area2D"]
+script = ExtResource("1_r345k")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(44, 19)
+scale = Vector2(0.03125, 0.03125)
+shape = SubResource("CapsuleShape2D_n2rxu")
+
+[node name="Emote" type="Sprite2D" parent="."]
+position = Vector2(44, 20)
+scale = Vector2(1.29, 1)
+texture = SubResource("CompressedTexture2D_r345k")
+
+[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="."]
+position = Vector2(10, 10)
+rect = Rect2(-10, -10, 164, 92)
